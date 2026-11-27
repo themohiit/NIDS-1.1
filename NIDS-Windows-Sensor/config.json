@@ -1,0 +1,13 @@
+{
+  "api_url": "https://YOUR-NIDS-BACKEND.onrender.com",
+  "sensor_key": "PASTE_REGISTERED_SENSOR_KEY_HERE",
+  "interface": "",
+  "device_name": "Windows monitored device",
+  "batch_size": 20,
+  "flush_interval_seconds": 10,
+  "flow_idle_timeout_seconds": 15,
+  "flow_hard_timeout_seconds": 120,
+  "heartbeat_interval_seconds": 30,
+  "capture_filter": "ip and (tcp or udp)",
+  "verify_tls": true
+}

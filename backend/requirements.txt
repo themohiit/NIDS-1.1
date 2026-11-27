@@ -1,0 +1,7 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+pandas>=2.0,<3.0
+numpy>=1.26,<3.0
+scikit-learn==1.6.1  # Match the version used to serialize the supplied model artifacts
+joblib>=1.3,<2.0
+python-multipart>=0.0.9

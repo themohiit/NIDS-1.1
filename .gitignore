@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node / frontend build
+node_modules/
+dist/
+
+# Environment files — NEVER commit real credentials
+.env
+.env.*
+!.env.example
+
+# Sensor agent env — explicitly exclude even if nested
+sensor-agent/.env
+sensor-agent/.env.*
+!sensor-agent/.env.example
+
+# Frontend env
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# SQLite databases produced at runtime
+*.sqlite3
+*.sqlite
+*.db
+backend/data/
+
+# Model artifacts — pkl files are tracked via Git LFS or committed intentionally;
+# prevent accidentally committing additional serialised files.
+# (tracked models in backend/models/ are excluded from this rule)
+*.joblib
+backend/models/*.joblib
