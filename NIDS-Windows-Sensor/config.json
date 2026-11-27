@@ -1,5 +1,5 @@
 {
-  "api_url": "https://YOUR-NIDS-BACKEND.onrender.com",
+  "api_url": "https://nids-1-1.onrender.com",
   "sensor_key": "PASTE_REGISTERED_SENSOR_KEY_HERE",
   "interface": "",
   "device_name": "Windows monitored device",

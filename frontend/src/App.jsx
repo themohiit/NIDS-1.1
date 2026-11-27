@@ -7,7 +7,7 @@ import {
   Server, Wifi, ShieldCheck, UploadCloud, X, Zap, Eye, Pencil, Trash2,
 } from 'lucide-react'
 
-const API = import.meta.env.VITE_API_BASE_URL || 'http://localhost:8000'
+const API = import.meta.env.VITE_API_BASE_URL || 'https://nids-1-1.onrender.com'
 const fmt = (n) => Number(n || 0).toLocaleString()
 const pct = (n) => `${(Number(n || 0) * 100).toFixed(1)}%`
 const showValue = (value) => value === null || value === undefined || value === '' ? 'N/A' : value

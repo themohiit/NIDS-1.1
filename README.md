@@ -28,6 +28,14 @@ A local, defensive log-analysis prototype for CICIDS2017-style CSV flow records.
 - Node.js 18+
 - 2 terminals
 
+## Deployed endpoints
+
+- Frontend: <https://frontend-ivory-seven-50.vercel.app/>
+- Backend API: <https://nids-1-1.onrender.com>
+- Backend health check: <https://nids-1-1.onrender.com/api/health>
+
+The frontend defaults to this backend URL. Set `VITE_API_BASE_URL` in Vercel only when overriding it. The backend allows this Vercel origin for browser API requests. The Windows sensor's `config.json` also points to the deployed backend; add its one-time sensor key after registering a device.
+
 ## 1. Start the backend
 
 From the project root:

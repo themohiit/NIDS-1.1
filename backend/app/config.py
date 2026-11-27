@@ -9,7 +9,11 @@ BACKEND_DIR = APP_DIR.parent
 MODEL_DIR = BACKEND_DIR / "models"
 MAX_UPLOAD_BYTES = 100 * 1024 * 1024  # 100 MB
 MAX_ROWS = 300_000
-ALLOWED_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173"]
+ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://frontend-ivory-seven-50.vercel.app",
+]
 DATABASE_PATH = BACKEND_DIR / "data" / "nids.sqlite3"
 
 _DEFAULT_ADMIN_KEY = "dev-admin-change-this"
